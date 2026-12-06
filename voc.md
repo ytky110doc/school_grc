@@ -44,7 +44,7 @@ je porte, apporte, supporte|φερω
 
 Français|Grec
 ---|---
-l'homme, l'être humain|'ο ανθρωπο
+l'homme, l'être humain|'ο ανθρωπος
 le fils|'ο 'υιος
 la vie|'ο βιος
 la peur|'ο φοβος
@@ -57,3 +57,30 @@ j'ai, possède|εχω
 je règne, suis roi|βασιλευω
 je fuis|φευγω
 je mène, j'emmène|αγω
+
+## 5
+
+C'est écrit voc 5 mais ça devrait être le 4
+
+Français|Grec
+---|---
+le mortel|'ο βροτος
+le frère|'ο αδελφος
+l'artisan|'ο δημιουργος
+le maître d'école|'ο διδασκαλος
+le seigneur, le maître|'ο κυριος
+le peuple|'ο δημος
+le peuple, la troupe|'ο λαος
+l'ennemi|'ο πολεμιος
+la guerre|'ο πολεμος
+l'allié|'ο συμμαχος
+le sommeil|'ο 'υπνος
+le mort, le cadavre|'ο νεκρος
+le trésor|'ο θησαυρος
+la richesse|'ο πλουτος
+l'or|'ο χρυσος
+l'argent (métal)|'ο αργυρος
+le bronze, l'airain|'ο χαλκος
+le fer|'ο σιδηρος
+la pierre|'ο λιθος
+la couronne|'ο στεφανος
