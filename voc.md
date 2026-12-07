@@ -1,4 +1,6 @@
-# Voc
+# Vocabulaire (Fiches)
+
+> Voir [voc-organon.md](voc-organon.md) pour les vocs dans l'Organon
 
 Ne pas oublier les esprits doux avant les voyelles quand il y a pas de "h".
 
